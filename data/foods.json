@@ -1,0 +1,110 @@
+{
+  "normal": [
+    {
+      "id": "milk",
+      "name": "Milk",
+      "calories": 110,
+      "protein": 7,
+      "calcium": 280,
+      "vitamin": 2,
+      "image": "https://images.pexels.com/photos/7937423/pexels-photo-7937423.jpeg",
+      "category": "dairy"
+    },
+    {
+      "id": "rice",
+      "name": "Rice",
+      "calories": 180,
+      "protein": 3,
+      "calcium": 8,
+      "vitamin": 1,
+      "image": "https://images.pexels.com/photos/723198/pexels-photo-723198.jpeg",
+      "category": "carb"
+    },
+    {
+      "id": "chicken",
+      "name": "Chicken",
+      "calories": 155,
+      "protein": 29,
+      "calcium": 12,
+      "vitamin": 1,
+      "image": "https://images.pexels.com/photos/2338407/pexels-photo-2338407.jpeg",
+      "category": "protein"
+    },
+    {
+      "id": "fruit",
+      "name": "Fruit",
+      "calories": 55,
+      "protein": 1,
+      "calcium": 18,
+      "vitamin": 4,
+      "image": "https://images.pexels.com/photos/1132047/pexels-photo-1132047.jpeg",
+      "category": "fruit"
+    },
+    {
+      "id": "veggies",
+      "name": "Veggies",
+      "calories": 25,
+      "protein": 2,
+      "calcium": 20,
+      "vitamin": 3,
+      "image": "https://images.pexels.com/photos/1640777/pexels-photo-1640777.jpeg",
+      "category": "veggie"
+    },
+    {
+      "id": "yogurt",
+      "name": "Yogurt",
+      "calories": 80,
+      "protein": 5,
+      "calcium": 130,
+      "vitamin": 1,
+      "image": "https://images.pexels.com/photos/128865/pexels-photo-128865.jpeg",
+      "category": "dairy"
+    }
+  ],
+  "challenge": [
+    {
+      "id": "bubbletea",
+      "name": "Bubble Tea",
+      "calories": 330,
+      "protein": 2,
+      "calcium": 15,
+      "vitamin": 0,
+      "penalty": 8,
+      "image": "https://images.pexels.com/photos/6413701/pexels-photo-6413701.jpeg",
+      "category": "drink"
+    },
+    {
+      "id": "fries",
+      "name": "Fries",
+      "calories": 290,
+      "protein": 3,
+      "calcium": 5,
+      "vitamin": 0,
+      "penalty": 6,
+      "image": "https://images.pexels.com/photos/1583884/pexels-photo-1583884.jpeg",
+      "category": "carb"
+    },
+    {
+      "id": "burger",
+      "name": "Burger",
+      "calories": 430,
+      "protein": 15,
+      "calcium": 25,
+      "vitamin": 1,
+      "penalty": 7,
+      "image": "https://images.pexels.com/photos/1639557/pexels-photo-1639557.jpeg",
+      "category": "protein"
+    },
+    {
+      "id": "donut",
+      "name": "Donut",
+      "calories": 240,
+      "protein": 2,
+      "calcium": 6,
+      "vitamin": 0,
+      "penalty": 5,
+      "image": "https://images.pexels.com/photos/4686958/pexels-photo-4686958.jpeg",
+      "category": "treat"
+    }
+  ]
+}

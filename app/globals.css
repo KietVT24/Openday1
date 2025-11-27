@@ -23,4 +23,68 @@ body {
   background: var(--background);
   color: var(--foreground);
   font-family: Arial, Helvetica, sans-serif;
+  overscroll-behavior: none;
+  touch-action: pan-y pinch-zoom;
+}
+
+/* Fix cho drag and drop trên mobile */
+* {
+  -webkit-tap-highlight-color: transparent;
+}
+
+/* Cho phép drag trên tất cả draggable elements */
+[data-dnd-draggable="true"] {
+  touch-action: none !important;
+  -webkit-user-select: none;
+  user-select: none;
+}
+
+/* Prevent scroll khi đang drag */
+body.dragging {
+  overflow: hidden;
+  touch-action: none;
+}
+
+/* Fix cho conveyor belt */
+.conveyor-container {
+  touch-action: pan-y !important;
+}
+
+/* Fix cho meal tray */
+.meal-tray-container {
+  touch-action: none !important;
+}
+
+/* Ensure DragOverlay appears on top of everything */
+[data-dnd-kit-drag-overlay] {
+  z-index: 9999 !important;
+  pointer-events: none;
+}
+
+/* Smooth cursor during drag */
+body.dragging {
+  cursor: grabbing !important;
+}
+
+/* Prevent text selection during drag */
+body.dragging * {
+  user-select: none !important;
+  -webkit-user-select: none !important;
+}
+
+/* Add glow animation for drag overlay */
+@keyframes glow-pulse {
+  0%, 100% {
+    box-shadow: 0 0 40px rgba(255, 0, 255, 0.6);
+  }
+  50% {
+    box-shadow: 0 0 80px rgba(255, 0, 255, 0.9);
+  }
+}
+
+/* Enhance mobile touch feedback */
+@media (hover: none) and (pointer: coarse) {
+  [data-dnd-kit-drag-overlay] {
+    transform: scale(1.5) !important;
+  }
 }
